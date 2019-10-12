@@ -1,4 +1,4 @@
-Open Banking Api
+Open Banking API
 
-https://apisandbox.openbankproject.com/
-https://apiexplorersandbox.openbankproject.com
+Sandbox 1 -> https://apisandbox.openbankproject.com/
+Sandbox 2 -> https://apiexplorersandbox.openbankproject.com
